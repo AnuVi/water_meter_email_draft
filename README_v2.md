@@ -45,14 +45,14 @@ I can't remeber when it was, but I was ready to unlearn my actions during submit
 - Open _Gmail Drafts_
 
 <img width="320" height="55" alt="image" src="https://github.com/user-attachments/assets/2481ee6f-5bd2-40d3-a4db-91464e1f30d9" />
-
+<br><br>
 
 
   
 - **Control the data.**
   
 <img width="379" height="157" alt="image" src="https://github.com/user-attachments/assets/2c227384-68a0-4077-9912-3079cba8426d" />
-
+<br><br>
 
 
 
