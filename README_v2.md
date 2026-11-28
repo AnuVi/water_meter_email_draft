@@ -10,14 +10,11 @@ I can't remeber when it was, but I was ready to unlearn my actions during submit
 - Open _Google Sheets_.
   <img width="957" height="124" alt="image" src="https://github.com/user-attachments/assets/39bd0b91-615e-4329-8a4d-c39ae733c2bc" />
 
-- **Click Uus rida/New Row** → A new row is created with the first day of the current month as the date.
+- **Click Uus rida/New Row** → A new row is created with the first day of the current month as the date. The previous month's final **readings are automatically carried over**as the starting readings for Külm/Cold and Sooja/Hot Water water.
      <img width="952" height="118" alt="image" src="https://github.com/user-attachments/assets/ab52cde7-8894-4c79-a72f-ee2b43de3319" />
 
-- The previous month's final **readings are automatically carried over**as the starting readings for Külm/Cold and Sooja/Hot Water water.
-      <img width="675" height="84" alt="image" src="https://github.com/user-attachments/assets/b1078a07-519b-47d4-8cff-53330d7228d6" />
-
 - **Enter the final readings** for Külm/Cold and Sooja/Hot Water for this 
-
+    <img width="675" height="84" alt="image" src="https://github.com/user-attachments/assets/b1078a07-519b-47d4-8cff-53330d7228d6" />
 - **Click the button E-posti mustand/Create Email Draft** → The corresponding email draft (_sender' address, recipent's aadrees, subject line, text in the bocy_) is created in Gmail.
 
 
