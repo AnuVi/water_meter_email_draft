@@ -7,8 +7,10 @@ I can't remeber when it was, but I was ready to unlearn my actions during submit
 
 ## Process at the moment:
 - Open _Google Sheets_.
+  <img width="957" height="124" alt="image" src="https://github.com/user-attachments/assets/39bd0b91-615e-4329-8a4d-c39ae733c2bc" />
+
   - **Click Uus rida/New Row** → A new row is created with the first day of the current month as the date.
-      <img width="653" height="244" alt="image" src="https://github.com/user-attachments/assets/3949faf4-8c9d-4cdb-83f9-f785a86f6f14" />
+     
   - The previous month's final **readings are automatically carried over**as the starting readings for Külm/Cold and Sooja/Hot Water water.
    <img width="676" height="134" alt="image" src="https://github.com/user-attachments/assets/769c8af0-7656-42f9-a886-d2ee8ae051cc" />
   - **Enter the final readings** for Külm/Cold and Sooja/Hot Water for this 
