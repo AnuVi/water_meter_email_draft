@@ -7,22 +7,22 @@ I can't remeber when it was, but I was ready to unlearn my actions during submit
 
 ## Process at the moment:
 - Open _Google Sheets_.
-  - Click New Row/Uus rida → A new row is created with the first day of the current month as the date.
+  - **Click Uus rida/New Row** → A new row is created with the first day of the current month as the date.
       <img width="653" height="244" alt="image" src="https://github.com/user-attachments/assets/3949faf4-8c9d-4cdb-83f9-f785a86f6f14" />
-  - The previous month's final readings are automatically carried over as the starting readings for hot and cold water.
+  - The previous month's final **readings are automatically carried over**as the starting readings for Külm/Cold and Sooja/Hot Water water.
    <img width="676" height="134" alt="image" src="https://github.com/user-attachments/assets/769c8af0-7656-42f9-a886-d2ee8ae051cc" />
-  - Enter the final readings for Cold and Hot Water.
+  - **Enter the final readings** for Külm/Cold and Sooja/Hot Water for this 
    <img width="675" height="84" alt="image" src="https://github.com/user-attachments/assets/b1078a07-519b-47d4-8cff-53330d7228d6" />
 
-  - Click the button E-posti mustand/Create Email Draft → The corresponding email draft is created in Gmail.
+  - **Click the button E-posti mustand/Create Email Draft** → The corresponding email draft is created in Gmail.
     
 - Open _Gmail Drafts_
   <img width="320" height="55" alt="image" src="https://github.com/user-attachments/assets/2481ee6f-5bd2-40d3-a4db-91464e1f30d9" />
 
-  - Control the data.
+  - **Control the data.**
     <img width="379" height="157" alt="image" src="https://github.com/user-attachments/assets/2c227384-68a0-4077-9912-3079cba8426d" />
 
-  - Click Send-button.
+  -** Click Send-button.**
 
 
 ## Tools
