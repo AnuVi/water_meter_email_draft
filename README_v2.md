@@ -1,5 +1,19 @@
 [Read: How it all started?](https://github.com/AnuVi/water_meter_email_draft/blob/main/README_v1.md)
 
+# Table of Contents / Sisukord
+
+- [Purpose](#purpose)
+  - [Process at the moment](#process-at-the-moment)
+    - [Google Sheets](#google-sheets)
+    - [GMail](#gmail)
+  - [Tools](#tools)
+  - [Script](#script)
+
+- [Eesmärk](#eesmärk)
+  - [Hetke versioon](#hetke-versioon)
+  - [Tööriistad](#tööriistad)
+  - [Script](#script-1)
+
 # Purpose 
 Each month begins with sending my water readings by email to the accountant of the housing cooperative.
 
