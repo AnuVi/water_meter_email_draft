@@ -7,18 +7,20 @@ I can't remeber when it was, but I was ready to unlearn my actions during submit
 
 ## Process at the moment:
 ### Google Sheets
-- Open _Google Sheets_.
+- Open _Google Sheets_. 
+| Kpv / Date | Külm vesi algus / Cold water start | Külm vesi lõpp / Cold water end | Külma vee kulu / Cold water consumption | Soe vesi algus / Hot water start | Soe vesi lõpp / Hot water end | Sooja vee kulu / Hot water consumption |
+|---|---|---|---|---|---|
   <img width="957" height="124" alt="image" src="https://github.com/user-attachments/assets/39bd0b91-615e-4329-8a4d-c39ae733c2bc" />
 
-- **Click Uus rida/New Row** → A new row is created with the first day of the current month as the date. The previous month's final **readings are automatically carried over** as the starting readings for Külm/Cold and Sooja/Hot Water water.
+- **Click Uus rida/New Row** → A new row is created with the first day of the current month as the date. The previous month's final **readings are automatically carried over** as the starting readings for Külm/Cold and Sooja/Hot water water.
      <img width="952" height="118" alt="image" src="https://github.com/user-attachments/assets/ab52cde7-8894-4c79-a72f-ee2b43de3319" />
 
-- **Enter the final readings** for Külm/Cold and Sooja/Hot Water for this 
+- **Enter the final readings** for Külm/Cold and Sooja/Hot water for this month. GSheets calculates.
     <img width="675" height="84" alt="image" src="https://github.com/user-attachments/assets/b1078a07-519b-47d4-8cff-53330d7228d6" />
 - **Click the button E-posti mustand/Create Email Draft** → The corresponding email draft (_sender' address, recipent's aadrees, subject line, text in the bocy_) is created in Gmail.
 
 
-###GMail
+### GMail
 - Open _Gmail Drafts_
   <img width="320" height="55" alt="image" src="https://github.com/user-attachments/assets/2481ee6f-5bd2-40d3-a4db-91464e1f30d9" />
   
