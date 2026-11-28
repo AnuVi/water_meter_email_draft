@@ -10,7 +10,7 @@ I can't remeber when it was, but I was ready to unlearn my actions during submit
 - Open _Google Sheets_. 
 
 | Kpv / Date | Külm vesi algus / Cold water start | Külm vesi lõpp / Cold water end | Külma vee kulu / Cold water consumption | Soe vesi algus / Hot water start | Soe vesi lõpp / Hot water end | Sooja vee kulu / Hot water consumption |
-| | | | | | | |
+|---|---|---|---|---|---|---|
   <img width="957" height="124" alt="image" src="https://github.com/user-attachments/assets/39bd0b91-615e-4329-8a4d-c39ae733c2bc" />
 
 - **Click Uus rida/New Row** → A new row is created with the first day of the current month as the date. The previous month's final **readings are automatically carried over** as the starting readings for Külm/Cold and Sooja/Hot water water.
