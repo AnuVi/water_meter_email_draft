@@ -31,12 +31,14 @@ I can't remeber when it was, but I was ready to unlearn my actions during submit
 - Open _Gmail Drafts_
 
 <img width="320" height="55" alt="image" src="https://github.com/user-attachments/assets/2481ee6f-5bd2-40d3-a4db-91464e1f30d9" />
+
   
 - **Control the data.**
   
 <img width="379" height="157" alt="image" src="https://github.com/user-attachments/assets/2c227384-68a0-4077-9912-3079cba8426d" />
 
--** Click Send-button.**
+
+- **Click Send-button.**
 
 
 ## Tools
@@ -47,6 +49,7 @@ I can't remeber when it was, but I was ready to unlearn my actions during submit
 
 ## Script
 [Script_v2.js](https://github.com/AnuVi/water_meter_email_draft/blob/main/script_v2.js)
+
 
 # Eesmärk
 [Eelmise katsetuse edasiarendus](https://github.com/AnuVi/water_meter_email_draft/blob/main/README_v1.md#eesm%C3%A4rk-est).
