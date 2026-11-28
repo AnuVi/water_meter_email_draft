@@ -10,7 +10,7 @@ I can't remeber when it was, but I was ready to unlearn my actions during submit
 - Open _Google Sheets_.
   <img width="957" height="124" alt="image" src="https://github.com/user-attachments/assets/39bd0b91-615e-4329-8a4d-c39ae733c2bc" />
 
-- **Click Uus rida/New Row** → A new row is created with the first day of the current month as the date. The previous month's final **readings are automatically carried over**as the starting readings for Külm/Cold and Sooja/Hot Water water.
+- **Click Uus rida/New Row** → A new row is created with the first day of the current month as the date. The previous month's final **readings are automatically carried over** as the starting readings for Külm/Cold and Sooja/Hot Water water.
      <img width="952" height="118" alt="image" src="https://github.com/user-attachments/assets/ab52cde7-8894-4c79-a72f-ee2b43de3319" />
 
 - **Enter the final readings** for Külm/Cold and Sooja/Hot Water for this 
