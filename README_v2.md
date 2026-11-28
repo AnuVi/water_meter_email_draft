@@ -42,7 +42,7 @@ I can't remeber when it was, but I was ready to unlearn my actions during submit
 
 ### GMail
 
-- Open _Gmail Drafts_
+- **Open _Gmail Drafts_**.
 
 <img width="320" height="55" alt="image" src="https://github.com/user-attachments/assets/2481ee6f-5bd2-40d3-a4db-91464e1f30d9" />
 <br><br>
